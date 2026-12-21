@@ -1,4 +1,4 @@
-<h1>Hi 👋, I'm Nicole</h1>
+<h1>Hi, I'm Nicole (˶ᵔᗜᵔ˶)ﾉﾞ</h1>
 <p>I have experience with full-stack development, and am curious to learn new things; take a look at my pinned projects to see some of my work. Shoot me an email if you're interested in working together! Other than arguing with a semicolon for three hours, I love to sing with my band and eat delicious foods ദ്ദി(≧ڡ≦*) !</p>
 <h2>🚀 Languages and Tools I Use</h2>
 <p align="left"> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> 
