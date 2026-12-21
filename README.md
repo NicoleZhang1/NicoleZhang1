@@ -4,11 +4,20 @@
 
 <h2>🚀 Languages and Tools I Use</h2>
 
-<p><b>Languages</b></p>
-<p><img src="https://skillicons.dev/icons?i=py,js,html,css" alt="Python, JavaScript, HTML, CSS" /></p>
+<p>
+  <b>Languages</b><br />
+  <img src="https://skillicons.dev/icons?i=py,js,html,css" alt="Icons for the languages listed below" /><br />
+  Python, JavaScript, HTML, CSS
+</p>
 
-<p><b>Frameworks and Libraries</b></p>
-<p><img src="https://skillicons.dev/icons?i=react,nodejs,electron,django,bootstrap" alt="React, Node.js, Electron, Django, Bootstrap" /></p>
+<p>
+  <b>Frameworks and Libraries</b><br />
+  <img src="https://skillicons.dev/icons?i=react,nodejs,electron,django,bootstrap" alt="Icons for the frameworks and libraries listed below" /><br />
+  React, Node.js, Electron, Django, Bootstrap
+</p>
 
-<p><b>Databases and Tools</b></p>
-<p><img src="https://skillicons.dev/icons?i=postgres,supabase,git,figma" alt="PostgreSQL, Supabase, Git, Figma" /></p>
+<p>
+  <b>Databases and Tools</b><br />
+  <img src="https://skillicons.dev/icons?i=postgres,supabase,git,figma" alt="Icons for the databases and tools listed below" /><br />
+  PostgreSQL, Supabase, Git, Figma
+</p>
