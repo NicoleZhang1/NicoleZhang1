@@ -1,6 +1,6 @@
 <h1>Hi, I'm Nicole (˶ᵔᗜᵔ˶)ﾉﾞ</h1>
 
-<p>I have experience with full-stack development, and am curious to learn new things; take a look at my pinned projects to see some of my work. <a href="mailto:nicolezhang.develop@gmail.com">Shoot me an email</a> (nicolezhang.develop@gmail.com) if you're interested in working together! Other than arguing with a semicolon for three hours, I love to sing with my band and eat sushi  ദ്ദി(≧ڡ≦*)  !</p>
+<p>I have experience with full-stack development, and am curious to learn new things; take a look at my pinned projects to see some of my work. Shoot me an email if you're interested in working together! Other than arguing with a semicolon for three hours, I love to sing with my band and eat sushi  ദ്ദി(≧ڡ≦*)  !</p>
 
 <h2>🚀 Languages and Tools I Use</h2>
 
